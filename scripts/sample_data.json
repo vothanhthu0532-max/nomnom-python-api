@@ -1,0 +1,205 @@
+{
+  "users": [
+    {"username": "admin", "password": "admin123", "full_name": "Quản trị viên", "role": "admin"},
+    {"username": "user", "password": "user123", "full_name": "Người dùng mẫu", "role": "user"}
+  ],
+
+  "categories": [
+    {"name": "Món xào", "description": "Các món xào nhanh trên chảo"},
+    {"name": "Món canh", "description": "Canh và súp ăn kèm cơm"},
+    {"name": "Món kho - hầm", "description": "Các món nấu lâu, đậm vị"},
+    {"name": "Món chiên", "description": "Các món chiên, rán"},
+    {"name": "Món luộc - hấp", "description": "Các món ít dầu mỡ"},
+    {"name": "Món nước", "description": "Bún, phở, mì, hủ tiếu"}
+  ],
+
+  "ingredients": [
+    {"name": "thịt bò", "type": "đạm"},
+    {"name": "thịt heo", "type": "đạm"},
+    {"name": "thịt gà", "type": "đạm"},
+    {"name": "sườn heo", "type": "đạm"},
+    {"name": "tôm", "type": "đạm"},
+    {"name": "cá lóc", "type": "đạm"},
+    {"name": "trứng", "type": "đạm"},
+    {"name": "đậu hũ", "type": "đạm"},
+    {"name": "gạo", "type": "tinh bột"},
+    {"name": "bún", "type": "tinh bột"},
+    {"name": "bánh phở", "type": "tinh bột"},
+    {"name": "mì", "type": "tinh bột"},
+    {"name": "khoai tây", "type": "tinh bột"},
+    {"name": "cà rốt", "type": "rau củ"},
+    {"name": "hành tây", "type": "rau củ"},
+    {"name": "cà chua", "type": "rau củ"},
+    {"name": "rau muống", "type": "rau củ"},
+    {"name": "cải ngọt", "type": "rau củ"},
+    {"name": "bí đao", "type": "rau củ"},
+    {"name": "giá đỗ", "type": "rau củ"},
+    {"name": "nấm rơm", "type": "rau củ"},
+    {"name": "bông cải xanh", "type": "rau củ"},
+    {"name": "hành lá", "type": "rau củ"},
+    {"name": "thơm", "type": "trái cây"},
+    {"name": "chanh", "type": "trái cây"},
+    {"name": "muối", "type": "gia vị"},
+    {"name": "nước mắm", "type": "gia vị"},
+    {"name": "tỏi", "type": "gia vị"},
+    {"name": "gừng", "type": "gia vị"},
+    {"name": "đường", "type": "gia vị"},
+    {"name": "tiêu", "type": "gia vị"},
+    {"name": "sả", "type": "gia vị"},
+    {"name": "dầu ăn", "type": "gia vị"}
+  ],
+
+  "recipes": [
+    {
+      "name": "Bò hầm rau củ", "category": "Món kho - hầm", "region": "nam", "difficulty": "trung bình",
+      "cooking_time": 90, "servings": 4, "description": "Món bò hầm mềm, ăn với bánh mì hoặc cơm.",
+      "instructions": "Ướp thịt bò với tỏi, muối. Xào săn thịt, thêm nước và hầm 60 phút. Cho cà rốt, khoai tây, hành tây vào hầm thêm 20 phút.",
+      "ingredients": [["thịt bò", "500g"], ["cà rốt", "2 củ"], ["khoai tây", "2 củ"], ["hành tây", "1 củ"], ["tỏi", "3 tép"], ["muối", "1 muỗng cà phê"]]
+    },
+    {
+      "name": "Bò xào hành tây", "category": "Món xào", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 20, "servings": 2, "description": "Món xào nhanh, thịt bò mềm.",
+      "instructions": "Ướp thịt bò với tỏi, tiêu, nước mắm. Phi tỏi, xào thịt bò lửa lớn rồi cho hành tây vào đảo đều.",
+      "ingredients": [["thịt bò", "300g"], ["hành tây", "1 củ"], ["tỏi", "2 tép"], ["tiêu", "1 ít"], ["nước mắm", "1 muỗng"], ["dầu ăn", "2 muỗng"]]
+    },
+    {
+      "name": "Phở bò", "category": "Món nước", "region": "bắc", "difficulty": "khó",
+      "cooking_time": 180, "servings": 4, "description": "Món nước truyền thống miền Bắc.",
+      "instructions": "Ninh xương lấy nước dùng với gừng, hành tây nướng. Trụng bánh phở, xếp thịt bò thái mỏng, chan nước dùng sôi.",
+      "ingredients": [["thịt bò", "400g"], ["bánh phở", "500g"], ["hành tây", "1 củ"], ["gừng", "1 nhánh"], ["hành lá", "3 cây"], ["nước mắm", "2 muỗng"], ["muối", "1 ít"]]
+    },
+    {
+      "name": "Trứng chiên cà chua", "category": "Món chiên", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 15, "servings": 2, "description": "Món ăn nhanh cho bữa tối.",
+      "instructions": "Đánh trứng với hành lá, nước mắm. Xào cà chua cho mềm rồi đổ trứng vào chiên chín.",
+      "ingredients": [["trứng", "3 quả"], ["cà chua", "2 quả"], ["hành lá", "2 cây"], ["nước mắm", "1 muỗng"], ["dầu ăn", "2 muỗng"]]
+    },
+    {
+      "name": "Canh cà chua trứng", "category": "Món canh", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 15, "servings": 3, "description": "Canh chua nhẹ, nấu nhanh.",
+      "instructions": "Xào cà chua, thêm nước đun sôi. Đánh trứng rồi đổ từ từ vào nồi, nêm muối, thêm hành lá.",
+      "ingredients": [["cà chua", "2 quả"], ["trứng", "2 quả"], ["hành lá", "2 cây"], ["muối", "1 ít"]]
+    },
+    {
+      "name": "Rau muống xào tỏi", "category": "Món xào", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 10, "servings": 2, "description": "Món rau quen thuộc của bữa cơm Việt.",
+      "instructions": "Luộc sơ rau muống. Phi thơm tỏi, cho rau vào xào lửa lớn, nêm nước mắm.",
+      "ingredients": [["rau muống", "1 bó"], ["tỏi", "4 tép"], ["nước mắm", "1 muỗng"], ["dầu ăn", "2 muỗng"]]
+    },
+    {
+      "name": "Canh rau muống", "category": "Món canh", "region": "bắc", "difficulty": "dễ",
+      "cooking_time": 15, "servings": 3, "description": "Canh thanh mát, dễ nấu.",
+      "instructions": "Đun sôi nước, cho rau muống vào, nêm muối và vắt chút chanh.",
+      "ingredients": [["rau muống", "1 bó"], ["chanh", "1/2 quả"], ["muối", "1 ít"]]
+    },
+    {
+      "name": "Khoai tây xào cà rốt", "category": "Món xào", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 20, "servings": 2, "description": "Món chay đơn giản.",
+      "instructions": "Thái sợi khoai tây và cà rốt. Phi tỏi rồi xào chín, nêm muối.",
+      "ingredients": [["khoai tây", "2 củ"], ["cà rốt", "1 củ"], ["tỏi", "2 tép"], ["muối", "1 ít"], ["dầu ăn", "2 muỗng"]]
+    },
+    {
+      "name": "Thịt kho trứng", "category": "Món kho - hầm", "region": "nam", "difficulty": "trung bình",
+      "cooking_time": 75, "servings": 4, "description": "Món kho ngày Tết của miền Nam.",
+      "instructions": "Ướp thịt heo với nước mắm, đường, tỏi. Luộc trứng bóc vỏ. Kho thịt với nước dừa hoặc nước lọc khoảng 60 phút rồi cho trứng vào.",
+      "ingredients": [["thịt heo", "500g"], ["trứng", "5 quả"], ["nước mắm", "3 muỗng"], ["đường", "2 muỗng"], ["tỏi", "3 tép"]]
+    },
+    {
+      "name": "Sườn xào chua ngọt", "category": "Món xào", "region": "khác", "difficulty": "trung bình",
+      "cooking_time": 40, "servings": 3, "description": "Sườn chua ngọt đưa cơm.",
+      "instructions": "Chiên sơ sườn. Pha nước sốt từ cà chua, đường, nước mắm. Rim sườn với sốt và thơm đến khi sệt.",
+      "ingredients": [["sườn heo", "500g"], ["cà chua", "2 quả"], ["thơm", "1/4 quả"], ["đường", "2 muỗng"], ["nước mắm", "2 muỗng"], ["tỏi", "2 tép"]]
+    },
+    {
+      "name": "Canh bí đao sườn", "category": "Món canh", "region": "nam", "difficulty": "dễ",
+      "cooking_time": 45, "servings": 4, "description": "Canh ngọt thanh, mát.",
+      "instructions": "Hầm sườn lấy nước ngọt 30 phút. Cho bí đao vào nấu chín, nêm muối, thêm hành lá.",
+      "ingredients": [["sườn heo", "300g"], ["bí đao", "1 trái"], ["hành lá", "2 cây"], ["muối", "1 ít"]]
+    },
+    {
+      "name": "Gà kho gừng", "category": "Món kho - hầm", "region": "trung", "difficulty": "dễ",
+      "cooking_time": 40, "servings": 3, "description": "Gà kho gừng thơm ấm.",
+      "instructions": "Ướp gà với gừng, nước mắm, đường. Kho lửa nhỏ đến khi nước sệt, rắc tiêu.",
+      "ingredients": [["thịt gà", "500g"], ["gừng", "1 nhánh"], ["nước mắm", "2 muỗng"], ["đường", "1 muỗng"], ["tiêu", "1 ít"]]
+    },
+    {
+      "name": "Gà xào sả", "category": "Món xào", "region": "trung", "difficulty": "dễ",
+      "cooking_time": 30, "servings": 3, "description": "Gà xào sả ớt thơm nồng.",
+      "instructions": "Băm sả, ướp gà với sả, tỏi, nước mắm. Xào lửa lớn đến khi gà săn và vàng.",
+      "ingredients": [["thịt gà", "400g"], ["sả", "3 cây"], ["tỏi", "2 tép"], ["nước mắm", "2 muỗng"], ["dầu ăn", "2 muỗng"]]
+    },
+    {
+      "name": "Cá lóc kho tộ", "category": "Món kho - hầm", "region": "nam", "difficulty": "trung bình",
+      "cooking_time": 50, "servings": 3, "description": "Món kho đặc trưng miền Tây.",
+      "instructions": "Ướp cá với nước mắm, đường, tiêu, tỏi. Kho trong nồi đất lửa nhỏ đến khi cá thấm.",
+      "ingredients": [["cá lóc", "1 con"], ["nước mắm", "3 muỗng"], ["đường", "2 muỗng"], ["tiêu", "1 ít"], ["tỏi", "2 tép"], ["hành lá", "2 cây"]]
+    },
+    {
+      "name": "Canh chua cá lóc", "category": "Món canh", "region": "nam", "difficulty": "trung bình",
+      "cooking_time": 35, "servings": 4, "description": "Canh chua ngọt của miền Nam.",
+      "instructions": "Nấu nước với thơm, cà chua. Cho cá vào nấu chín, thêm giá, nêm nước mắm, đường, chanh.",
+      "ingredients": [["cá lóc", "1 con"], ["thơm", "1/4 quả"], ["cà chua", "2 quả"], ["giá đỗ", "100g"], ["nước mắm", "2 muỗng"], ["đường", "1 muỗng"], ["chanh", "1 quả"]]
+    },
+    {
+      "name": "Tôm rim", "category": "Món kho - hầm", "region": "trung", "difficulty": "dễ",
+      "cooking_time": 25, "servings": 2, "description": "Tôm rim mặn ngọt đậm đà.",
+      "instructions": "Phi tỏi, cho tôm vào đảo, thêm nước mắm, đường. Rim lửa nhỏ đến khi tôm bóng đẹp.",
+      "ingredients": [["tôm", "300g"], ["tỏi", "3 tép"], ["nước mắm", "2 muỗng"], ["đường", "1 muỗng"], ["tiêu", "1 ít"]]
+    },
+    {
+      "name": "Tôm luộc", "category": "Món luộc - hấp", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 10, "servings": 2, "description": "Giữ nguyên vị ngọt của tôm.",
+      "instructions": "Đun sôi nước với gừng, cho tôm vào luộc 3 - 5 phút. Chấm muối tiêu chanh.",
+      "ingredients": [["tôm", "300g"], ["gừng", "1 lát"], ["muối", "1 ít"], ["tiêu", "1 ít"], ["chanh", "1 quả"]]
+    },
+    {
+      "name": "Bông cải xanh luộc", "category": "Món luộc - hấp", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 10, "servings": 2, "description": "Món rau ít dầu mỡ.",
+      "instructions": "Cắt bông cải thành miếng nhỏ, luộc trong nước sôi có chút muối khoảng 3 phút.",
+      "ingredients": [["bông cải xanh", "1 cây"], ["muối", "1 ít"]]
+    },
+    {
+      "name": "Đậu hũ sốt cà chua", "category": "Món chiên", "region": "bắc", "difficulty": "dễ",
+      "cooking_time": 20, "servings": 2, "description": "Món đậu mềm, sốt chua ngọt.",
+      "instructions": "Chiên vàng đậu hũ. Xào cà chua với tỏi thành sốt, cho đậu vào rim, thêm hành lá.",
+      "ingredients": [["đậu hũ", "4 miếng"], ["cà chua", "2 quả"], ["hành lá", "2 cây"], ["tỏi", "2 tép"], ["nước mắm", "1 muỗng"], ["dầu ăn", "3 muỗng"]]
+    },
+    {
+      "name": "Cải ngọt xào nấm", "category": "Món xào", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 15, "servings": 2, "description": "Món rau xào thanh đạm.",
+      "instructions": "Phi tỏi, xào nấm rơm trước, cho cải ngọt vào đảo nhanh, nêm muối.",
+      "ingredients": [["cải ngọt", "1 bó"], ["nấm rơm", "150g"], ["tỏi", "2 tép"], ["muối", "1 ít"], ["dầu ăn", "2 muỗng"]]
+    },
+    {
+      "name": "Mì xào bò", "category": "Món xào", "region": "khác", "difficulty": "trung bình",
+      "cooking_time": 25, "servings": 2, "description": "Mì xào giòn với thịt bò và rau.",
+      "instructions": "Trụng mì. Xào thịt bò với tỏi, cho cải ngọt và cà rốt vào, cuối cùng cho mì vào đảo đều.",
+      "ingredients": [["mì", "2 vắt"], ["thịt bò", "200g"], ["cải ngọt", "1/2 bó"], ["cà rốt", "1 củ"], ["tỏi", "2 tép"], ["nước mắm", "1 muỗng"], ["dầu ăn", "2 muỗng"]]
+    },
+    {
+      "name": "Bún bò Huế", "category": "Món nước", "region": "trung", "difficulty": "khó",
+      "cooking_time": 150, "servings": 5, "description": "Món bún cay nồng xứ Huế.",
+      "instructions": "Hầm xương và thịt bò với sả để lấy nước dùng. Nêm nước mắm, muối. Trụng bún, xếp thịt, chan nước dùng.",
+      "ingredients": [["bún", "1kg"], ["thịt bò", "500g"], ["sả", "5 cây"], ["hành lá", "3 cây"], ["nước mắm", "3 muỗng"], ["muối", "1 ít"]]
+    },
+    {
+      "name": "Cơm chiên trứng", "category": "Món chiên", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 15, "servings": 2, "description": "Tận dụng cơm nguội.",
+      "instructions": "Phi tỏi, cho cơm nguội vào đảo tơi, đổ trứng vào đảo đều, thêm hành lá và nước mắm.",
+      "ingredients": [["gạo", "2 chén cơm"], ["trứng", "2 quả"], ["hành lá", "2 cây"], ["tỏi", "2 tép"], ["nước mắm", "1 muỗng"], ["dầu ăn", "2 muỗng"]]
+    },
+    {
+      "name": "Cháo gà", "category": "Món nước", "region": "khác", "difficulty": "dễ",
+      "cooking_time": 60, "servings": 4, "description": "Cháo nóng, dễ ăn.",
+      "instructions": "Luộc gà với gừng lấy nước. Nấu gạo với nước luộc gà đến khi nhừ, xé thịt gà cho vào, rắc hành lá, tiêu.",
+      "ingredients": [["gạo", "1 chén"], ["thịt gà", "1/2 con"], ["gừng", "1 nhánh"], ["hành lá", "2 cây"], ["tiêu", "1 ít"], ["muối", "1 ít"]]
+    }
+  ],
+
+  "reviews": [
+    {"username": "user", "recipe": "Bò hầm rau củ", "rating": 5, "comment": "Rất ngon, dễ làm"},
+    {"username": "user", "recipe": "Trứng chiên cà chua", "rating": 4, "comment": "Nhanh gọn cho bữa tối"},
+    {"username": "admin", "recipe": "Bò hầm rau củ", "rating": 4, "comment": "Thịt mềm"},
+    {"username": "admin", "recipe": "Phở bò", "rating": 5, "comment": "Nước dùng thơm"}
+  ]
+}

@@ -1,1 +1,1 @@
-"""NomNom API application package."""
+"""NomNom API."""

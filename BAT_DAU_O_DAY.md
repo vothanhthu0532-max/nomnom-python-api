@@ -1,61 +1,44 @@
-# BẮT ĐẦU Ở ĐÂY – NomNom Python API
+# BẮT ĐẦU Ở ĐÂY – NomNom API 2.0
 
-## Mục tiêu bản đầu
+## 1. Thay bản cũ bằng bản mới (trong thư mục đã nối GitHub)
 
-Có Backend Python chạy trên máy, lưu công thức bằng SQL và gợi ý món theo nguyên liệu. **Không cần giao diện.**
+1. **Tắt server** đang chạy (bấm Ctrl+C trong Terminal).
+2. Mở thư mục `nomnom-python-api` cũ, **xóa hết mọi thứ, CHỪA LẠI** 2 thư mục:
+   - `.git` (thư mục ẩn, giữ để còn nối với GitHub)
+   - `.venv` (giữ để khỏi cài lại thư viện)
+3. Chép toàn bộ nội dung bản mới vào thư mục đó.
 
-## 1. Chuẩn bị
-
-- Cài Python 3.10 trở lên và VS Code.
-- Giải nén file ZIP, vào VS Code → **File → Open Folder** → chọn thư mục `nomnom-python-api`.
-- Mở **Terminal → New Terminal** (PowerShell).
-
-## 2. Chạy lần đầu
-
-Gõ lần lượt (đang ở thư mục gốc dự án):
+## 2. Chạy
 
 ```powershell
-py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m scripts.seed
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --reload
 ```
 
-Sau đó mở **http://127.0.0.1:8000/docs**.
+Mở **http://127.0.0.1:8000/docs**.
 
-Nếu PowerShell báo lỗi `py`, thử thay bằng `python` ở dòng tạo môi trường. Nếu máy chưa cài Python, cài Python rồi chạy lại.
+## 3. Kiểm thử
 
-## 3. Thử các API
-
-Trong `/docs`:
-
-1. Mở `GET /recipes`, chọn **Try it out → Execute**: xem công thức mẫu.
-2. Mở `POST /recommendations`, gửi:
-
-```json
-{"ingredients": ["thịt bò", "cà rốt", "khoai tây"]}
-```
-
-3. Xem tỷ lệ phù hợp và nguyên liệu còn thiếu.
-4. Thử `POST /recipes` để thêm công thức; `PUT` sửa; `DELETE` xóa.
-
-## 4. Kiểm thử
-
-Mở Terminal khác (hoặc dừng server bằng Ctrl+C) rồi chạy:
+Mở Terminal thứ 2:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-## 5. Lưu code lên GitHub
+Kết quả đúng: **24 passed**.
 
-- Tạo repository **Private** tên `nomnom-python-api` trên GitHub.
-- Trong VS Code mở Source Control, khởi tạo Git repository, commit sau khi chạy thành công.
-- Chọn **Publish Branch** hoặc nối remote theo hướng dẫn GitHub để push lên repository riêng.
-- **Không đưa `.venv`, `.env`, `data/*.db` lên GitHub**; chúng đã nằm trong `.gitignore`.
+## 4. Thử nhanh trên /docs
 
-## 6. Phần chưa làm
+1. Bấm **Authorize** (góc phải) → `admin` / `admin123` → **Authorize** → **Close**.
+2. `GET /recipes` → **Try it out** → **Execute**: xem 24 món mẫu.
+3. `POST /recommendations` → gửi:
+   ```json
+   {"ingredients": ["bò", "cà rốt", "khoai tây", "hành tây"]}
+   ```
+4. `GET /stats`: thống kê (chỉ admin).
+5. Bấm **Authorize** → **Logout**, đăng nhập lại bằng `user` / `user123` rồi thử `GET /stats` → bị chặn **403**.
 
-Đây mới là **MVP**: chưa có đăng nhập/phân quyền, chưa deploy public, chưa có thuật toán gợi ý theo định lượng, chưa có báo cáo chính thức. Xem `docs/PHAM_VI.md`.
+## 5. Lưu lên GitHub
 
-**Ưu tiên hiện tại:** chạy API và kiểm thử thành công; học chi tiết code sau.
+VS Code → Source Control → ghi `Phien ban 2.0: MVC, dang nhap, phan quyen` → **Commit** → **Sync Changes**.
